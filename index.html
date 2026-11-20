@@ -9,67 +9,76 @@
         body {
             font-family: Arial, sans-serif;
             text-align: center;
+            margin: 0;
+            background-color: #f4f4f4;
         }
 
-        /* Menu Style */
         .menu {
             background-color: #333;
-            padding: 10px;
+            padding: 15px;
         }
 
-        .menu a {
-            color: white;
-            text-decoration: none;
-            padding: 12px 20px;
-            display: inline-block;
-        }
-
-        .menu a:hover {
+        .menu button {
             background-color: #555;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            margin: 5px;
             border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
         }
 
-        section {
-            margin-top: 40px;
+        .menu button:hover {
+            background-color: #007bff;
+        }
+
+        .content {
+            margin-top: 30px;
         }
 
         img {
             width: 300px;
-            height: auto;
+            border-radius: 10px;
+        }
+
+        #spidy {
+            display: none;
         }
     </style>
 </head>
 <body>
 
-
-    <!-- Navigation Menu -->
+    <!-- Menu -->
     <div class="menu">
-        <a href="#about">About Me</a>
-        <a href="#spidy">Spidy</a>
+        <button onclick="showSection('about')">About Me</button>
+        <button onclick="showSection('spidy')">Spidy</button>
     </div>
 
-    <!-- About Me Section -->
-    <section id="about">
+    <!-- About Me -->
+    <div id="about" class="content">
         <h1>Hello</h1>
         <p>My name is Ye Lin Aung</p>
         <p>My Student ID is 682115513</p>
         <p>I like to play music</p>
         <img src="CAMT.jpg" alt="CAMT Image">
-    </section>
+    </div>
 
-    <!-- Spidy Section -->
-    <section id="spidy">
+    <!-- Spidy -->
+    <div id="spidy" class="content">
         <h1>Spidy</h1>
         <img src="spd.jpg" alt="Spidy Image">
         <p>This is a cute Spidy image from New York.</p>
-    </section>
+    </div>
 
+    <script>
+        function showSection(section) {
+            document.getElementById("about").style.display = "none";
+            document.getElementById("spidy").style.display = "none";
 
-    <p>My name is Ye Lin Aung</p>
-    <img src="CAMT.jpg" alt="CAMT image">
-
-    <img src="spd.jpg" alt="spidy image">
-    <p>This is Spidy Man live in NewYork</p>
+            document.getElementById(section).style.display = "block";
+        }
+    </script>
 
 </body>
 </html>
