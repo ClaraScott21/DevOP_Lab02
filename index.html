@@ -3,11 +3,65 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>My Profile</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        /* Menu Style */
+        .menu {
+            background-color: #333;
+            padding: 10px;
+        }
+
+        .menu a {
+            color: white;
+            text-decoration: none;
+            padding: 12px 20px;
+            display: inline-block;
+        }
+
+        .menu a:hover {
+            background-color: #555;
+            border-radius: 5px;
+        }
+
+        section {
+            margin-top: 40px;
+        }
+
+        img {
+            width: 300px;
+            height: auto;
+        }
+    </style>
 </head>
 <body>
-    <p>My name is Ye Lin Aung</p>
-    <p>My Student ID is 682115513</p>
-    <img src="CAMT.jpg" alt="CAMT image">
+
+    <!-- Navigation Menu -->
+    <div class="menu">
+        <a href="#about">About Me</a>
+        <a href="#spidy">Spidy</a>
+    </div>
+
+    <!-- About Me Section -->
+    <section id="about">
+        <h1>Hello</h1>
+        <p>My name is Ye Lin Aung</p>
+        <p>My Student ID is 682115513</p>
+        <p>I like to play music</p>
+        <img src="CAMT.jpg" alt="CAMT Image">
+    </section>
+
+    <!-- Spidy Section -->
+    <section id="spidy">
+        <h1>Spidy</h1>
+        <img src="spd.jpg" alt="Spidy Image">
+        <p>This is a cute Spidy image from New York.</p>
+    </section>
+
 </body>
 </html>
