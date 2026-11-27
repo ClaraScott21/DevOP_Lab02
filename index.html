@@ -1,84 +1,87 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>My Profile</title>
 
     <style>
-        body {
-            font-family: Arial, sans-serif;
-            text-align: center;
-            margin: 0;
-            background-color: #f4f4f4;
-        }
+      body {
+        font-family: Arial, sans-serif;
+        text-align: center;
+        margin: 0;
+        background-color: #f4f4f4;
+      }
 
-        .menu {
-            background-color: #333;
-            padding: 15px;
-        }
+      .menu {
+        background-color: #333;
+        padding: 15px;
+      }
 
-        .menu button {
-            background-color: #555;
-            color: white;
-            border: none;
-            padding: 12px 25px;
-            margin: 5px;
-            border-radius: 5px;
-            cursor: pointer;
-            font-size: 16px;
-        }
+      .menu button {
+        background-color: #555;
+        color: white;
+        border: none;
+        padding: 12px 25px;
+        margin: 5px;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 16px;
+      }
 
-        .menu button:hover {
-            background-color: #007bff;
-        }
+      .menu button:hover {
+        background-color: #007bff;
+      }
 
-        .content {
-            margin-top: 30px;
-        }
+      .content {
+        margin-top: 30px;
+      }
 
-        img {
-            width: 300px;
-            border-radius: 10px;
-        }
+      img {
+        width: 300px;
+        border-radius: 10px;
+        transition: transform 0.3s;
+      }
 
-        #spidy {
-            display: none;
-        }
+      img:hover {
+        transform: scale(1.05);
+      }
+
+      #spidy {
+        display: none;
+      }
     </style>
-</head>
-<body>
-
+  </head>
+  <body>
     <!-- Menu -->
     <div class="menu">
-        <button onclick="showSection('about')">About Me</button>
-        <button onclick="showSection('spidy')">Spidy</button>
+      <button onclick="showSection('about')">About Me</button>
+      <button onclick="showSection('spidy')">Spidy</button>
     </div>
 
     <!-- About Me -->
     <div id="about" class="content">
-        <h1>Hello</h1>
-        <p>My name is Ye Lin Aung</p>
-        <p>My Student ID is 682115513</p>
-        <p>I like to play music</p>
-        <img src="CAMT.jpg" alt="CAMT Image">
+      <h1>Hello</h1>
+      <p>My name is Ye Lin Aung</p>
+      <p>My Student ID is 682115513</p>
+      <p>I like to play music</p>
+      <img src="CAMT.jpg" alt="CAMT Image" />
     </div>
 
     <!-- Spidy -->
     <div id="spidy" class="content">
-        <h1>Spidy</h1>
-        <img src="spd.jpg" alt="Spidy Image">
-        <p>This is a cute Spidy image from New York.</p>
+      <h1>Spidy</h1>
+      <img src="spd.jpg" alt="Spidy Image" />
+      <p>This is a cute Spidy image from New York.</p>
     </div>
 
     <script>
-        function showSection(section) {
-            document.getElementById("about").style.display = "none";
-            document.getElementById("spidy").style.display = "none";
+      function showSection(section) {
+        document.getElementById("about").style.display = "none";
+        document.getElementById("spidy").style.display = "none";
 
-            document.getElementById(section).style.display = "block";
-        }
+        document.getElementById(section).style.display = "block";
+      }
     </script>
-
-</body>
+  </body>
 </html>
